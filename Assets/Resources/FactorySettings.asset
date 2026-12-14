@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b71da19983cb4ac49dd375ae689c19bf, type: 3}
+  m_Name: FactorySettings
+  m_EditorClassIdentifier:
+  site: Bengaluru
+  latitude: 12.9716
+  longitude: 77.5946
+  stations:
+  - title: Assembly
+    meshPrefix: AssemblyCell_
+    capacity: 40
+    occupancy: 060000000e000000140000001f000000190000001100000020000000230000001d0000001a000000
+    entries: 0b0000001b000000270000002c0000002300000013000000300000002b0000003800000026000000
+    camera: {pitch: 28, yaw: 35, distance: 10}
+  - title: Machining
+    meshPrefix: CNC_
+    capacity: 30
+    occupancy: 05000000090000000e00000017000000120000000f0000001b000000170000001300000012000000
+    entries: 08000000150000001c000000260000001d00000012000000220000001e0000001d00000016000000
+    camera: {pitch: 31, yaw: -42, distance: 12}
+  - title: Storage
+    meshPrefix: Rack_
+    capacity: 25
+    occupancy: 03000000080000000f000000120000000e0000000b000000110000000d0000000b0000000c000000
+    entries: 070000000d00000019000000210000001b000000100000001600000020000000120000000e000000
+    camera: {pitch: 35, yaw: 76, distance: 12}
+  - title: Packing
+    meshPrefix: PackingTable_
+    capacity: 25
+    occupancy: 04000000090000000c0000000d000000110000000e0000001000000014000000160000000f000000
+    entries: 0a00000011000000190000001d0000001f000000170000001a00000023000000270000001e000000
+    camera: {pitch: 34, yaw: 55, distance: 9}
+  - title: Dispatch
+    meshPrefix: Dispatch_Pallet_
+    capacity: 20
+    occupancy: 0200000004000000070000000c0000000f000000090000000c000000110000000d0000000a000000
+    entries: 060000000a000000150000001c0000001d0000000f00000013000000200000001900000010000000
+    camera: {pitch: 34, yaw: -70, distance: 10}
+  icons:
+  - {fileID: 21300000, guid: 1a74c41b0346d7d4599925e28f334801, type: 3}
+  - {fileID: 21300000, guid: cb93144cf2921404ea04c1c2d091cf8e, type: 3}
+  - {fileID: 21300000, guid: 806a0340109199549b1ba5cbc39e3078, type: 3}
+  - {fileID: 21300000, guid: 40fb61a55306edf45970ca57de8e50d5, type: 3}
+  - {fileID: 21300000, guid: 14b42095f3e9a0545bac113f2c32342e, type: 3}
+  - {fileID: 21300000, guid: a6159d0459145ad49acaecbe98446b6a, type: 3}
+  - {fileID: 21300000, guid: 3d9bbfd718a75624f83f0dcd9c76ac01, type: 3}
+  - {fileID: 21300000, guid: 0410204d2124d26409c8e051bba984d3, type: 3}
+  - {fileID: 21300000, guid: cc7548b29da18c942a2c8e4c98b7effc, type: 3}
+  - {fileID: 21300000, guid: b38ad4c896484ee44a992659bdc32a8b, type: 3}
+  - {fileID: 21300000, guid: f386f774643364d4e8ae7bca645d3d02, type: 3}
+  - {fileID: 21300000, guid: 3f60be1ab434ab743ae84737d42aec47, type: 3}

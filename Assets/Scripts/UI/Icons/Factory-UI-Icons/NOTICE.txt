@@ -1,0 +1,1 @@
+Google Material Icons (Round) - https://github.com/google/material-design-icons - Apache 2.0. PNGs renamed and exported as white alpha masks for Unity UI tinting. Original transparency retained.
